@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_cost,selling_price
+PROD-101,Electronics Item1,Electronics,2541,4030.24
+PROD-102,Electronics Item2,Electronics,4378,7546.5
+PROD-103,Electronics Item3,Electronics,3900,6397.2
+PROD-104,Electronics Item4,Electronics,3618,5053.35
+PROD-105,Electronics Item5,Electronics,2947,4142.12
+PROD-106,Fashion Item1,Fashion,440,741.17
+PROD-107,Fashion Item2,Fashion,957,1445.2
+PROD-108,Fashion Item3,Fashion,1092,1703.4
+PROD-109,Fashion Item4,Fashion,949,1406.3
+PROD-110,Fashion Item5,Fashion,825,1309.63
+PROD-111,Home & Kitchen Item1,Home & Kitchen,713,1041.81
+PROD-112,Home & Kitchen Item2,Home & Kitchen,908,1477.23
+PROD-113,Home & Kitchen Item3,Home & Kitchen,1132,1813.66
+PROD-114,Home & Kitchen Item4,Home & Kitchen,768,1133.51
+PROD-115,Home & Kitchen Item5,Home & Kitchen,1182,1926.84
+PROD-116,Beauty Item1,Beauty,1222,1963.3
+PROD-117,Beauty Item2,Beauty,947,1566.72
+PROD-118,Beauty Item3,Beauty,451,677.56
+PROD-119,Beauty Item4,Beauty,491,674.72
+PROD-120,Beauty Item5,Beauty,756,1068.26
+PROD-121,Sports Item1,Sports,1118,1672.92
+PROD-122,Sports Item2,Sports,598,938.33
+PROD-123,Sports Item3,Sports,1755,2432.15
+PROD-124,Sports Item4,Sports,955,1587.92
+PROD-125,Sports Item5,Sports,1100,1548.49
