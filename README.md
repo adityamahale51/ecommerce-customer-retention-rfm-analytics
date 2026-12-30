@@ -20,4 +20,9 @@ An end-to-end Data Analytics project built with **Python (Pandas, NumPy, Matplot
 - `dashboard_screenshot.png` — Power BI executive report preview
 
 ## Dashboard Preview
-![Power BI Dashboard](dashboard_screenshot.png)
+## Dashboard Preview
+![Power BI Dashboard](Dashboard.png)
+
+## Exploratory Data Analysis (Python)
+![Python EDA Charts](Charts.png)
+
